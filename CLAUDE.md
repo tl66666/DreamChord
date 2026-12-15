@@ -14,8 +14,10 @@ The creative Agent is a bounded collaborator with conversations, layered memory,
 apps/web                 React/Vite frontend
 apps/server              Express/Prisma backend
 packages/story-domain    shared story graph and patch contracts
-docs                     handoff, showcase, and QA screenshots
-scripts                  workspace and launcher diagnostics
+assets                   asset packs: voice-packs / music-packs / audio-packs / story-packs
+source-assets            official source art (see source-assets/README.md)
+scripts                  asset packaging, diagnostics, and launcher checks (see scripts/README.md)
+docs                     docs hub (docs/README.md), story archives (docs/story/), verification records (docs/verification/)
 ```
 
 Use the repository root for all pnpm commands. The workspace is pinned to `pnpm@9.1.0`.

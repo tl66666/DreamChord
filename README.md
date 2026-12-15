@@ -22,19 +22,19 @@
 | 第五章 | 给尚未寄出的回信 | 夏禾确认新的排练机会，陆青追查委托记录，两条行动线留下不同回应 |
 | 第六章 | 在雨停以前回信 | 夏禾核实排班与巡演条件后回信，陆青查阅不能拍摄的档案 |
 
-播放器“镇子与人物”补充刘叔、杂货铺沈芸的日常与两篇生活短篇，配有原创半身档案肖像；栖川镇的路线、营生与礼堂借用关系分开说明既有事实和新增设定。第四章中刘济安与沈芸正式参与故事并拥有固定日语声线；陶宁、周岑仍标为后续登场。[世界与人物档案](docs/story/paint/WORLD_AND_CAST.md) · [故事详情与实机截图](https://tl66666.github.io/DreamChord/story-paint.html) · [本轮交接](docs/WORLD_PREVIEW_SHOWCASE_2026-11-09.md)
+播放器“镇子与人物”补充刘叔、杂货铺沈芸的日常与两篇生活短篇，配有原创半身档案肖像；栖川镇的路线、营生与礼堂借用关系分开说明既有事实和新增设定。第四章中刘济安与沈芸正式参与故事并拥有固定日语声线；陶宁、周岑仍标为后续登场。[世界与人物档案](docs/story/paint/WORLD_AND_CAST.md) · [故事详情与实机截图](https://tl66666.github.io/DreamChord/story-paint.html) · [本轮交接](docs/verification/WORLD_PREVIEW_SHOWCASE_2026-11-09.md)
 
 ![序章真实开场：程见的房间与新作品标题](docs/screenshots/paint-renamed-opening.png)
 
 默认中文字幕与日语配音；原四位角色沿用既有声线，第四章为两位新登场人物各增加固定声线，并新增36句预录日语对白；第五章沿用这些声线，新增24句预录对白与两张叙事背景；第六章增加21句对白与雨中档案室背景。第二章新增回信、候场走廊与修复资料三张叙事图，第三章新增夏日工作室、海边候车处与档案桌。Qwen3-TTS 提供原创合成参考，GPT-SoVITS v2ProPlus 合成正式对白，角色绑定一次，续写沿用。从已有音乐中选8首 TAM Music Factory、魔王魂、龍的交響楽与甘茶の音楽工房的作品，按场景切换、复现并留出静默；音效 OtoLogic（CC BY 4.0），保留旧 TERNOX 配乐供既有副本使用。技术校验已完成，尚未完成人耳听感验收，不承诺真人级表演。
 
-读完序章可带入自己的私有工作台继续创作，保留角色、声音、背景与音乐。已有四个篇章的官方作品可执行 `pnpm --filter dreamchord-server exec tsx prisma/installPaintChapterFour.ts --check` 预检第四章，再以 `--apply` 显式追加；安装前会校验旧章、媒体、音色绑定和作者改动，不覆盖私人副本。已有序章至第四章的官方作品可用 `pnpm --filter dreamchord-server exec tsx prisma/installPaintChapterFive.ts --check` 检查，再以 `--apply` 追加第五章。首次安装与素材说明见[第五章制作记录](docs/PAINT_CHAPTER_FIVE.md)；`pnpm test:paint` 验证素材与配音包。
+读完序章可带入自己的私有工作台继续创作，保留角色、声音、背景与音乐。已有四个篇章的官方作品可执行 `pnpm --filter dreamchord-server exec tsx prisma/installPaintChapterFour.ts --check` 预检第四章，再以 `--apply` 显式追加；安装前会校验旧章、媒体、音色绑定和作者改动，不覆盖私人副本。已有序章至第四章的官方作品可用 `pnpm --filter dreamchord-server exec tsx prisma/installPaintChapterFive.ts --check` 检查，再以 `--apply` 追加第五章。首次安装与素材说明见[第五章制作记录](docs/story/PAINT_CHAPTER_FIVE.md)；`pnpm test:paint` 验证素材与配音包。
 
 第一至第六章的故事背景可在素材库和编辑器中使用；编辑器支持按作品名、章节、场景描述和氛围搜索，已修改或删除的个人素材不会被自动覆盖或恢复。
 
-已安装第五章初版的官方作品，可通过 `pnpm --filter dreamchord-server exec tsx prisma/revisePaintChapterFive.ts --check` 预检次日场景演出更新，确认后用 `--apply` 应用；更新前请备份数据库。具体保护范围见[第五章制作记录](docs/PAINT_CHAPTER_FIVE.md)。
+已安装第五章初版的官方作品，可通过 `pnpm --filter dreamchord-server exec tsx prisma/revisePaintChapterFive.ts --check` 预检次日场景演出更新，确认后用 `--apply` 应用；更新前请备份数据库。具体保护范围见[第五章制作记录](docs/story/PAINT_CHAPTER_FIVE.md)。
 
-已有序章至第五章的官方作品可先执行 `pnpm --filter dreamchord-server exec tsx prisma/installPaintChapterSix.ts --check`，预检通过后以 `--apply` 追加第六章；操作前请备份数据库。[第六章制作记录](docs/PAINT_CHAPTER_SIX.md)。
+已有序章至第五章的官方作品可先执行 `pnpm --filter dreamchord-server exec tsx prisma/installPaintChapterSix.ts --check`，预检通过后以 `--apply` 追加第六章；操作前请备份数据库。[第六章制作记录](docs/story/PAINT_CHAPTER_SIX.md)。
 
 ![第一章实机：许野的炉前试排，完成后的海景与半身立绘](docs/screenshots/paint-chapter-one-rehearsal.webp)
 
@@ -48,7 +48,7 @@
 
 ![第六章实机：雨中的档案阅览室](docs/screenshots/paint-chapter-six-opening.png)
 
-本轮修复镜头移动断线、删除选项错接、删除其他章节清空当前修改，以及Agent取消复活、会话迟到响应、慢网轮询与失败保存丢正文。[创作流程复查记录](docs/STUDIO_RELIABILITY_2026-11-07.md) · [第三章中文阅读稿](docs/story/paint/reading-chapter-three.zh.md)。
+本轮修复镜头移动断线、删除选项错接、删除其他章节清空当前修改，以及Agent取消复活、会话迟到响应、慢网轮询与失败保存丢正文。[创作流程复查记录](docs/verification/STUDIO_RELIABILITY_2026-11-07.md) · [第三章中文阅读稿](docs/story/paint/reading-chapter-three.zh.md)。
 
 ## 官方短篇：明日列车与未完的谢幕
 
@@ -58,7 +58,7 @@
 
 角色音色绑定一次，后续台词由后台自动准备。中文原稿保留，日语翻译与配音独立缓存；改动只更新对应片段。新示例用 GPT-SoVITS v2ProPlus 合成对白，Qwen3-TTS 提供可追溯的预置合成参考音色，配乐选用 TERNOX CC0 真人作曲作品。正文和创作起始对白共 62 条中日音轨；不宣称已训练角色专属权重或达到真人表演水平。
 
-本机使用项目管理的声音引擎，无需另开配音页面。新环境可执行 `pnpm voice:setup`；已有 ProPlus 权重可执行 `pnpm voice:pro:configure`。`pnpm demo:curtain:seed` 补充新演示与官方音色，`pnpm test:curtain` 检查音轨、美术及来源。旧示例和已有作品保留。[故事与接手说明](docs/CURTAIN_CALL_DEMO.md)。
+本机使用项目管理的声音引擎，无需另开配音页面。新环境可执行 `pnpm voice:setup`；已有 ProPlus 权重可执行 `pnpm voice:pro:configure`。`pnpm demo:curtain:seed` 补充新演示与官方音色，`pnpm test:curtain` 检查音轨、美术及来源。旧示例和已有作品保留。[故事与接手说明](docs/story/CURTAIN_CALL_DEMO.md)。
 
 ## 声音库是怎样融入创作的
 
@@ -170,10 +170,13 @@ powershell -ExecutionPolicy Bypass -File .\scripts\doctor.ps1
 apps/web                 前端、故事编辑器、Agent、素材库和播放器
 apps/server              API、认证、Agent 服务、素材处理和 Prisma 数据层
 packages/story-domain    前后端共享的剧情图、补丁和健康检查规则
-scripts                  一键启动、环境诊断、数据备份和发布就绪检查
-docs                     使用、产品、架构、维护文档与真实项目截图
-source-assets            官方演示使用的源素材
+assets                   素材包：voice-packs（配音）、music-packs（音乐）、audio-packs（音效）、story-packs（故事包）
+source-assets            官方作品源素材（原画、立绘源图，说明见 source-assets/README.md）
+scripts                  素材生成打包、环境诊断与就绪检查（说明见 scripts/README.md）
+docs                     使用、产品、架构、作品档案、验证记录与真实截图（入口见 docs/README.md）
 ```
+
+官方作品的配音包、音乐、美术源图、故事原稿和制作命令的完整映射见 [作品与素材总索引](docs/PRODUCTIONS.md)。
 
 ## 适合不同读者的入口
 
@@ -181,6 +184,7 @@ source-assets            官方演示使用的源素材
 |---|---|
 | 第一次使用 | [新手入门](docs/GETTING_STARTED.md) |
 | 想创作完整故事 | [创作者工作流](docs/CREATOR_WORKFLOW.md) |
+| 想找官方作品的素材、设定或原稿 | [作品与素材总索引](docs/PRODUCTIONS.md) |
 | HR、老师或项目评审 | [项目概览](docs/PROJECT_OVERVIEW.md) |
 | 开发者或接手维护者 | [系统架构](docs/ARCHITECTURE.md) |
 | 想参与开发 | [贡献指南](CONTRIBUTING.md) |
