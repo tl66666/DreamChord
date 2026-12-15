@@ -1,5 +1,6 @@
 import express, { type Express } from 'express'
 import cors from 'cors'
+import fs from 'fs'
 import path from 'path'
 import projectRoutes from './routes/projects.js'
 import assetRoutes from './routes/assets.js'
@@ -71,6 +72,17 @@ export function createApp(dependencies: AppDependencies = {}): Express {
   app.use('/api', (_req, res) => {
     res.status(404).json({ error: '接口不存在' })
   })
+
+  // 生产部署：同源托管前端构建产物（设置 WEB_DIST_DIR 时启用，本地开发不受影响）
+  const webDistDir = process.env.WEB_DIST_DIR ? path.resolve(process.env.WEB_DIST_DIR) : ''
+  if (webDistDir && fs.existsSync(path.join(webDistDir, 'index.html'))) {
+    app.use(express.static(webDistDir))
+    app.use((req, res, next) => {
+      if (req.method !== 'GET' && req.method !== 'HEAD') return next()
+      if (req.path.startsWith('/api') || req.path.startsWith('/uploads')) return next()
+      res.sendFile(path.join(webDistDir, 'index.html'))
+    })
+  }
 
   app.use((error: unknown, _req: express.Request, res: express.Response, _next: express.NextFunction) => {
     console.error('[未捕获错误]', error)
