@@ -1,6 +1,6 @@
 # 《第七排，空座》与全项目配音验收
 
-2026-10-29，Windows / RTX 4060 Laptop 8 GB，保留已有数据库与旧项目。实施和来源见 [SEVENTH_ROW_DEMO.md](../SEVENTH_ROW_DEMO.md)。
+2026-10-29，Windows / RTX 4060 Laptop 8 GB，保留已有数据库与旧项目。实施和来源见 [SEVENTH_ROW_DEMO.md](../story/SEVENTH_ROW_DEMO.md)。
 
 ## 实际链路
 

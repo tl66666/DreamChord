@@ -2,10 +2,10 @@
 
 2026-11-06 发布。本页保留第二章及三章版本记录；当前已安全追加[第三章《风从夏日手记吹来》](PAINT_CHAPTER_THREE.md)，四章环境以新交接为准。固定作品仍为 `dreamchord-paint-prologue`，没有增加同名故事卡。默认中文字幕、固定角色日语配音。
 
-- [第二章中文阅读稿](story/paint/reading-chapter-two.zh.md)
-- [中日演出稿、全部分支与节点编号](story/paint/02-chapter-two.md)
-- [三章配乐进出、复现与音量表](story/paint/MUSIC-CUE-SHEET.md)
-- [配乐选用说明与原作者试听入口](paint-book-music-audition.html)
+- [第二章中文阅读稿](paint/reading-chapter-two.zh.md)
+- [中日演出稿、全部分支与节点编号](paint/02-chapter-two.md)
+- [三章配乐进出、复现与音量表](paint/MUSIC-CUE-SHEET.md)
+- [配乐选用说明与原作者试听入口](../paint-book-music-audition.html)
 - 本地播放：`http://127.0.0.1:5174/play/dreamchord-paint-prologue?chapter=2`
 
 ## 叙事修订
@@ -26,7 +26,7 @@
 
 音量是场景相对值，还会乘播放器的背景音乐总音量与对白压低系数；不能把数值当作响度单位。没有改动源曲响度、裁切或宣称无缝循环。保留纸张、木质和掌声音效，避免用配乐自动宣布“人物已经和解”。
 
-运行文件在 `/assets/audio/paint-book/`；完整来源、许可、SHA和处理记录见同目录 `music-credits.json`，结束页链接到 `credits.html`。这些文件用于本故事嵌入BGM，文档试听链接指向原作者，不将其制作成可单独分发的音乐合集。[来源与使用范围](../assets/story-packs/paint-book/MUSIC-SOURCE.md)。旧两首 TERNOX 文件和项目资产保留，私人副本继续可用。
+运行文件在 `/assets/audio/paint-book/`；完整来源、许可、SHA和处理记录见同目录 `music-credits.json`，结束页链接到 `credits.html`。这些文件用于本故事嵌入BGM，文档试听链接指向原作者，不将其制作成可单独分发的音乐合集。[来源与使用范围](../../assets/story-packs/paint-book/MUSIC-SOURCE.md)。旧两首 TERNOX 文件和项目资产保留，私人副本继续可用。
 
 三张新叙事图：柜台上的试演回信、文化站候场走廊、画外两张原貌。内置生图模型生成，保留原生PNG、生产PNG、完整提示与哈希，运行图1920×1080 WebP，全幅适配。来源在 `source-assets/paint-chapter-two/art-manifest.json`。沿用原角色透明立绘与播放器半身构图。
 

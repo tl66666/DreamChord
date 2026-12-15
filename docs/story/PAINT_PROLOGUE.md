@@ -22,9 +22,9 @@
 
 一个行动选择分别走向「对台词」或「整理道具」，之后汇合。序章有一个完整收尾与下一章悬念，不伪装成多结局长篇。故事通过人物行动、道具与时间顺序埋线，不在对白里解释全部世界规则。
 
-- [中文阅读稿](story/paint/reading.zh.md)：不带节点编号，正文按对台词路线连续展开，另一分支附在后面。
-- [正式中日文本](story/paint/00-prologue.md)：与图谱同步，包含两条分支。
-- [全篇创作设定](superpowers/specs/2026-11-02-paint-story-design.md)：有后续章节与世界真相，包含剧透。
+- [中文阅读稿](paint/reading.zh.md)：不带节点编号，正文按对台词路线连续展开，另一分支附在后面。
+- [正式中日文本](paint/00-prologue.md)：与图谱同步，包含两条分支。
+- [全篇创作设定](../superpowers/specs/2026-11-02-paint-story-design.md)：有后续章节与世界真相，包含剧透。
 - 正式数据：`packages/story-domain/src/paintPrologue.ts`（演出）、`paintNarration.ts`（中日叙述）、`paintLines.ts`（固定配音对白）。
 
 ## 声音、美术和来源

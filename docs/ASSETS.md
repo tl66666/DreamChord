@@ -591,11 +591,11 @@ Midjourney / Stable Diffusion / 通义万相 / 即梦 / DALL·E
 ## 使用方式
 
 ```md
-1. 按 ASSETS.md 生成并放置素材到 apps/web/public/assets/ 对应目录。
+1. 按 `docs/ASSETS.md`（本文件）生成并放置素材到 apps/web/public/assets/ 对应目录。
    - 立绘必须先白底生成再抠图，不要直接放白底图
    - 背景和插画不需要抠图
 2. 按 CHARACTERS.md 配置角色状态与 characterId 引用。
-3. 按 DEMO_STORY.md 创建官方示例项目（seed.ts 已内置）。
+3. 按 `docs/story/DEMO_STORY.md` 创建官方示例项目（seed.ts 已内置）。
 4. 用户可复制该项目作为模板进行改编，替换成自己的角色和场景。
 ```
 
@@ -656,4 +656,4 @@ pnpm test:voice-runtime    # 校验各包 manifest 与文件哈希（CI 也会�
 - `apps/web/public/assets/seventh-row/`：内置 image_gen 原创场景三张、角色三位各三表情，统一透明全身源图与正式舞台半身显示；来源哈希见 `provenance.json`。
 - `assets/voice-packs/seventh-row/`：Qwen3-TTS CustomVoice 预置合成角色录音 70 条（中日各 35），Apache-2.0 基础模型，非真人克隆、未宣称重新训练专属权重。每条文本、speaker、生成指令、处理记录、WAV/Ogg 哈希均可追溯。运行时在 `/assets/audio/seventh-row/`。
 - 五条配乐为 TERNOX 真人作曲 CC0 素材的重新选用；曲目对应、哈希与用途见该运行时目录的 `music-credits.json`。不使用用户所列商业作品的角色、美术、台词或 OST。
-- [完整剧情、来源与配音工作流](docs/SEVENTH_ROW_DEMO.md)。
+- [完整剧情、来源与配音工作流](story/SEVENTH_ROW_DEMO.md)。

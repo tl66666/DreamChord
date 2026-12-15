@@ -2,11 +2,11 @@
 
 2026-11-09 完成第四章正文与演出图；2026-11-10 完成媒体校验并追加到本机官方作品。部署到其他环境时，需先按发布脚本完成预检与安装。
 
-- [完整中文阅读稿](story/paint/reading-chapter-four.zh.md)
-- [中日演出稿及节点编号](story/paint/04-chapter-four.md)
-- [本轮连续性审查](story/paint/CONTINUITY_REVIEW_2026-11-09.md)
-- [已授权设计](superpowers/specs/2026-11-09-editor-assets-and-next-chapter-design.md)
-- [实施计划](superpowers/plans/2026-11-09-editor-assets-and-next-chapter.md)
+- [完整中文阅读稿](paint/reading-chapter-four.zh.md)
+- [中日演出稿及节点编号](paint/04-chapter-four.md)
+- [本轮连续性审查](paint/CONTINUITY_REVIEW_2026-11-09.md)
+- [已授权设计](../superpowers/specs/2026-11-09-editor-assets-and-next-chapter-design.md)
+- [实施计划](../superpowers/plans/2026-11-09-editor-assets-and-next-chapter.md)
 
 ## 正文与选择
 

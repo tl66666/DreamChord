@@ -2,7 +2,7 @@
 
 2026-11-09。本次增加游戏内可阅读的“镇子与人物”，不替换已发布四章，不写入章节数据库，不修改声音绑定。
 
-已复核 `packages/story-domain/src/paint*.ts` 实际演出源，并对照四章中文阅读稿与 `docs/PAINT_CHAPTER_THREE.md`。以下区分正文已有事实和本次新增设定。
+已复核 `packages/story-domain/src/paint*.ts` 实际演出源，并对照四章中文阅读稿与 `docs/story/PAINT_CHAPTER_THREE.md`。以下区分正文已有事实和本次新增设定。
 
 ## 人物
 

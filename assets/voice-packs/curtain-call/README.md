@@ -9,4 +9,4 @@
 - `comparison-*.wav`：两句相同中文文本的 Qwen 对照版本，未形成通用听感排名。
 - `asr-review.json`：辅助识别检查，不能作为真人表演或绝对自然度的证明。
 
-生成和打包脚本位于 `scripts/`，完整工作流见 [演示交接说明](../../../docs/CURTAIN_CALL_DEMO.md)。大模型权重不随包提交。播放器使用 `apps/web/public/assets/audio/curtain-call/` 的 Ogg，音乐另行记录 TERNOX CC0 来源。
+生成和打包脚本位于 `scripts/`，完整工作流见 [演示交接说明](../../../docs/story/CURTAIN_CALL_DEMO.md)。大模型权重不随包提交。播放器使用 `apps/web/public/assets/audio/curtain-call/` 的 Ogg，音乐另行记录 TERNOX CC0 来源。

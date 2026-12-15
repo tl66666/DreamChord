@@ -2,8 +2,8 @@
 
 当前官方作品已收录序章至第二章，固定项目 ID 仍为 `dreamchord-paint-prologue`。第一章为《为六月留一张明信片》，数据库 order=1、场景编号 `2-1` 至 `2-5`。本页保留第一章制作记录；三章安装、前文修订和新配乐以[第二章交接](PAINT_CHAPTER_TWO.md)为准。已装三章的环境不再运行旧的追加安装或序章升级命令。
 
-- [第一章中文连续阅读稿](story/paint/reading-chapter-one.zh.md)
-- [第一章中日演出稿与节点编号](story/paint/01-chapter-one.md)
+- [第一章中文连续阅读稿](paint/reading-chapter-one.zh.md)
+- [第一章中日演出稿与节点编号](paint/01-chapter-one.md)
 - [序章及既有角色、世界规则](PAINT_PROLOGUE.md)
 - 本地直接阅读：`http://127.0.0.1:5174/play/dreamchord-paint-prologue?chapter=1`
 
@@ -29,7 +29,7 @@ node scripts/package-paint-chapter-art.mjs --verify
 
 声音继续用既有 Qwen3-TTS 原创合成参考，由本机 GPT-SoVITS v2ProPlus 合成 68 句正式日语，约 359.7 秒。没有换演员、下载真人声优素材或训练角色专用权重。八份参考与序章 SHA 相同；追加章节沿用原绑定，不创建新音色档案。预录章节直接播放，用户无需逐句点击生成。
 
-WAV、参考、替补 take 与清单在 `assets/voice-packs/paint-chapter-one/`；运行 OGG 在 `apps/web/public/assets/audio/paint-chapter-one/`。音轨、日文、节点、角色及参考 SHA 一起校验。小模型 ASR 覆盖 68 句与八份参考，三句短句仍标为需复听；ASR 不判定情感、自然度或真人表演质量。详见[声音制作说明](../assets/voice-packs/paint-chapter-one/README.md)。
+WAV、参考、替补 take 与清单在 `assets/voice-packs/paint-chapter-one/`；运行 OGG 在 `apps/web/public/assets/audio/paint-chapter-one/`。音轨、日文、节点、角色及参考 SHA 一起校验。小模型 ASR 覆盖 68 句与八份参考，三句短句仍标为需复听；ASR 不判定情感、自然度或真人表演质量。详见[声音制作说明](../../assets/voice-packs/paint-chapter-one/README.md)。
 
 复用 TERNOX 的 CC0 实作配乐，异常调查和章尾停乐。未新增无来源的音乐；原 `paint-prologue/*-credits.json` 及 OtoLogic 音效署名继续保留。本章不强行叠加音效来制造惊吓。
 

@@ -2,10 +2,10 @@
 
 2026-11-07，官方作品`dreamchord-paint-prologue`追加第三章，数据库order=3。原序章/第一章/第二章的数据、ID、版本与声音绑定保持不变；没有另建重复作品。
 
-- [第三章中文阅读稿](story/paint/reading-chapter-three.zh.md)
-- [第三章中日演出稿与节点编号](story/paint/03-chapter-three.md)
-- [四章配乐节点表](story/paint/MUSIC-CUE-SHEET.md)
-- [本轮编辑器与Agent修复](STUDIO_RELIABILITY_2026-11-07.md)
+- [第三章中文阅读稿](paint/reading-chapter-three.zh.md)
+- [第三章中日演出稿与节点编号](paint/03-chapter-three.md)
+- [四章配乐节点表](paint/MUSIC-CUE-SHEET.md)
+- [本轮编辑器与Agent修复](../verification/STUDIO_RELIABILITY_2026-11-07.md)
 - 本地阅读：`http://127.0.0.1:5174/play/dreamchord-paint-prologue?chapter=3`
 
 ## 剧情与连续性

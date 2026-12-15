@@ -56,7 +56,7 @@
 - 原图始终保留，处理结果先作为候选图；检查边缘后再接受到素材库。
 - 接受立绘后，在目标故事中绑定角色与表情，才能用于镜头卡。
 
-详细要求见 [角色立绘规范](../SPRITE_ASSET_STANDARD.md) 和 [创作者工作流](CREATOR_WORKFLOW.md)。
+详细要求见 [角色立绘规范](SPRITE_ASSET_STANDARD.md) 和 [创作者工作流](CREATOR_WORKFLOW.md)。
 
 ## 使用创作 Agent
 
