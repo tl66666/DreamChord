@@ -10,6 +10,7 @@
 | 理解项目价值和完成度 | [项目概览](PROJECT_OVERVIEW.md) | 5 分钟 |
 | 完成一段可玩的故事 | [创作者工作流](CREATOR_WORKFLOW.md) | 15 分钟 |
 | 找到官方作品的素材、设定与原稿 | [作品与素材总索引](PRODUCTIONS.md) | 5 分钟 |
+| 续写官方故事或核对既成剧情 | [故事创作与接手索引](story/README.md) | 10 分钟 |
 | 理解系统如何工作 | [系统架构](ARCHITECTURE.md) | 15 分钟 |
 | 接手本轮声音、视觉与展示更新 | [当前迭代交接](CURRENT_HANDOFF.md) | 12 分钟 |
 | 接手维护或开发 | [贡献指南](../CONTRIBUTING.md) | 10 分钟 |
@@ -17,7 +18,7 @@
 
 ## 作品与素材
 
-- [作品与素材总索引](PRODUCTIONS.md)：五部官方作品的配音包、音乐、美术、脚本、命令与文档位置一览。
+- [作品与素材总索引](PRODUCTIONS.md)：四部官方作品及跨作品曲库的配音、音乐、美术、脚本、命令与文档位置。
 - [素材资料](ASSETS.md)：官方演示素材清单、音频曲库来源与许可、素材生成流程。
 - [角色资料](CHARACTERS.md)：官方演示角色设定与生成提示词。
 - [角色立绘规范](SPRITE_ASSET_STANDARD.md)：上传图片和透明立绘的制作要求。
@@ -51,7 +52,7 @@
 - [官方演示剧情](story/DEMO_STORY.md)：演示项目的剧情结构和分支说明。
 - [《夏日来信与未完之画》序章](story/PAINT_PROLOGUE.md)及[第一章](story/PAINT_CHAPTER_ONE.md)、[第二章](story/PAINT_CHAPTER_TWO.md)、[第三章](story/PAINT_CHAPTER_THREE.md)、[第四章](story/PAINT_CHAPTER_FOUR.md)、[第五章](story/PAINT_CHAPTER_FIVE.md)、[第六章](story/PAINT_CHAPTER_SIX.md)制作交接。
 - [《明日列车与未完的谢幕》](story/CURTAIN_CALL_DEMO.md)：官方推荐短篇的故事与接手说明。
-- [《第七排，空座》](story/SEVENTH_ROW_DEMO.md)：历史短篇的剧情、来源与配音工作流。
+- [《放映结束后的七秒》](story/SEVENTH_ROW_DEMO.md)：历史短篇的剧情、来源与配音工作流。
 - 阅读稿、演出稿与配乐节点表在 [story/paint/](story/paint/)。
 
 ## 维护与版本文档

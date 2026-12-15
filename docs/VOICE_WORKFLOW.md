@@ -47,7 +47,7 @@
 
 ## 模型与边界
 
-本轮本机首选 GPT-SoVITS v2ProPlus，中文与日语均由它合成；CosyVoice3 保留为可选配置。日语翻译可使用已配置的兼容模型或本机翻译组件。安装、引擎状态与授权参考片段见 [安装指南](GPT_SOVITS_SETUP.md)。Qwen3-TTS 用于生成可追溯的内置合成参考声线，当前没有接入为独立的在线流式服务。新短篇《明日列车与未完的谢幕》正文与创作起始对白共 62 条中日录音，公开试玩直接播放现有音轨，详见 [新演示说明](CURTAIN_CALL_DEMO.md)。
+本轮本机首选 GPT-SoVITS v2ProPlus，中文与日语均由它合成；CosyVoice3 保留为可选配置。日语翻译可使用已配置的兼容模型或本机翻译组件。安装、引擎状态与授权参考片段见 [安装指南](GPT_SOVITS_SETUP.md)。Qwen3-TTS 用于生成可追溯的内置合成参考声线，当前没有接入为独立的在线流式服务。新短篇《明日列车与未完的谢幕》正文与创作起始对白共 62 条中日录音，公开试玩直接播放现有音轨，详见 [新演示说明](story/CURTAIN_CALL_DEMO.md)。
 
 官方示例有五个角色的双语声线、部分内置中日配音、13 首 TERNOX CC0 配乐和 23 首社区原声集（甘茶の音楽工房 / TAM Music Factory / 魔王魂 / 龍的交響楽，均为真人作曲，见 `assets/music-packs/community-vn/`），声音库另附 3 组 OtoLogic 真人语气声线（`assets/voice-packs/dreamchord-human/`，CC BY 4.0）与 4 条台词型合成声线（`assets/voice-packs/dreamchord-dialogue/`，Qwen3-TTS 本地生成，中文与日文原创示例台词各 3 句）。**没有宣称所有剧情都已经预录，也没有宣称合成音与真人录音无法区分。** 新台词按绑定重新合成；声音资料、参考录音和音频素材分别管理。
 

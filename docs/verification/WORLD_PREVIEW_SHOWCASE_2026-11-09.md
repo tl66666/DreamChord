@@ -16,7 +16,7 @@
 - 预览：`FlowEditor.tsx`与`FlowEditor.preview.test.tsx`。
 - 阅读入口：`VisualNovelPlayer.tsx`；内容和阅读器在`paintWorldData.ts`、`PaintWorldPanel.tsx`。目前是官方作品专属静态补充，不是通用世界设定编辑器，不随私人模板导出。
 - 图片：`node scripts/package-paint-world-art.mjs`由已存原图重新打包；`pnpm test:presentation`同时校验新肖像原图/运行图哈希及详情页资源。
-- UI证据：[1440×900人物档案](screenshots/paint-world-1440.png)、[390×844人物档案](screenshots/paint-world-390.png)。截图来自真实运行界面。
+- UI证据：[1440×900人物档案](../screenshots/paint-world-1440.png)、[390×844人物档案](../screenshots/paint-world-390.png)。截图来自真实运行界面。
 
 ## 验证
 

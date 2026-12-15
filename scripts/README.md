@@ -35,7 +35,7 @@
 ## 《夏日来信与未完之画》（paint）
 
 - 生成：`generate-paint-dialogue.py`、`generate-paint-references.py`、`generate-paint-npc-references.py`、`render-paint-qwen.py`
-- 准备与导出：`prepare-paint-chapter-*.mjs`、`export-paint-script.mjs`、`export-paint-chapter-*.mjs`、`install-paint-chapter-five-preview.mjs`、`paint-chapter-five-preview.mjs`、`verify-paint-chapter-three.mjs`
+- 准备与导出：`prepare-paint-chapter-*.mjs`、`export-paint-script.mjs`、`export-paint-chapter-*.mjs`、`install-paint-chapter-five-preview.mjs`、`paint-chapter-five-preview.mjs`、`verify-paint-chapter-three.mjs`。构建 story-domain 后，`node scripts/export-paint-later-reading.mjs` 按当前图谱导出第五、六章两条路线的中文阅读稿；加 `--check` 只比较现有文件，不写入。
 - 打包：`package-paint-art.mjs`、`package-paint-chapter-art.mjs`、`package-paint-chapter-three/four-art.mjs`、`package-paint-world-art.mjs`、`package-paint-audio.mjs`、`package-paint-music-sfx.mjs`、`package-paint-book-music.mjs`
 - 审查：`review-paint-dialogue.py`
 - 校验：`paint-prologue-pack.test.mjs`、`paint-chapter-one/two/three/four/five/six-pack.test.mjs`、`paint-music-sfx.test.mjs`、`paint-book-music.test.mjs`（统一入口 `pnpm test:paint`）

@@ -4,6 +4,8 @@
 
 [在线项目展示](https://tl66666.github.io/DreamChord/) | [新手入门](docs/GETTING_STARTED.md) | [项目概览](docs/PROJECT_OVERVIEW.md) | [维护与迭代手册](docs/MAINTAINER_PLAYBOOK.md) | [完整文档](docs/README.md)
 
+续写官方故事或让其他 AI 接手时，从[故事创作与接手索引](docs/story/README.md)开始；其中分别标明已演出的剧情、未解线索和可调整的后续提案。
+
 当前远端构建状态请查看 [GitHub Actions](https://github.com/tl66666/DreamChord/actions)：Actions 会保留历史失败记录，请以最新提交的 CI 与项目展示页部署结果为准。
 
 ![DreamChord 新版首页与故事书架](docs/screenshots/home-1440.png)

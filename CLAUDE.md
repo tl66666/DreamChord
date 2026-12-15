@@ -6,6 +6,8 @@ This file is the operational guide for coding agents and maintainers working in 
 
 DreamChord is a visual-novel creation studio. The primary workflow is chapter -> scene -> shot card -> playable story. Raw graph editing is a supporting view, not the main writing experience.
 
+Before writing or changing an official story, read `docs/story/README.md` and the relevant story bible. Treat published graph facts, creative intent, unresolved evidence, and future proposals as distinct; verify the target project's actual version before any update.
+
 The creative Agent is a bounded collaborator with conversations, layered memory, tool use, structured proposals, review, apply, and undo. It must never silently mutate story data or promote suggestions into canon.
 
 ## Workspace

@@ -2,6 +2,8 @@
 
 本页回答两个问题：**官方作品的各种材料放在哪里**，以及**素材库按什么规则组织**。第一次找素材或续写作品时，从这里出发。
 
+剧情续写另从[故事创作与接手索引](story/README.md)进入；本页列出四部作品与一套跨作品共用曲库，曲库不是独立故事。
+
 ## 素材的三个层级
 
 素材按「源图 → 素材包 → 运行时文件」三层流动，修改时先改上游，再用脚本生成下游：
@@ -43,7 +45,7 @@ apps/web/public/assets/      第三层：运行时文件（前端直接引用的
 | 美术源素材 | `source-assets/paint-prologue/`、`paint-chapter-one/` 至 `paint-chapter-six/`、`paint-world/`（镇子与 NPC 档案肖像） |
 | 运行时美术/音频 | `apps/web/public/assets/paint-prologue/`、`paint-world/`、`audio/paint-book/`、`audio/paint-*/` |
 | 生成与打包脚本 | `scripts/generate-paint-*.py`、`prepare-paint-*.mjs`、`package-paint-*.mjs`、`export-paint-*.mjs` |
-| 数据库安装命令 | `pnpm demo:paint:seed`（序章）、`pnpm demo:paint:chapter-one|three|five|six`、`prisma/revisePaintChapterFive.ts`、`prisma/releasePaintBook.ts` |
+| 数据库安装命令 | `pnpm demo:paint:seed`（序章）；`pnpm demo:paint:chapter-one`、`pnpm demo:paint:chapter-three`、`pnpm demo:paint:chapter-five`、`pnpm demo:paint:chapter-six` 分别为对应安装入口；第五章修订及其他版本见各章交接文档。执行前先确认目标版本及参数。 |
 | 校验测试 | `pnpm test:paint` |
 
 ### 2. 《明日列车与未完的谢幕》（终页归弦 · 官方推荐短篇）
@@ -60,7 +62,7 @@ apps/web/public/assets/      第三层：运行时文件（前端直接引用的
 | 数据库播种与校验 | `pnpm demo:curtain:seed`、`pnpm test:curtain` |
 | 配乐 | TERNOX CC0 真人作曲（见 `assets/music-packs/ternox-vn/`） |
 
-### 3. 《第七排，空座》（第七排 · 历史短篇）
+### 3. 《放映结束后的七秒》（第七排 · 历史短篇）
 
 白帆影院的最后一夜：放映员陆遥、独立歌手程夏、声音修复师陈屿。约 6–8 分钟、一次分歧两个结局。入口 `/play/dreamchord-seventh-row`，作为历史资源保留。
 
